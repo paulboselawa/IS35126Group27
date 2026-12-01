@@ -113,11 +113,12 @@ function casHeader(string $title, string $active = ''): void {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($title) ?> - CAS Resources</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/img/cas-mark.svg">
     <link rel="stylesheet" href="assets/cas.css">
 </head>
 <body>
 <header class="cas-top">
-    <a class="cas-brand" href="index.php">CAS <span>Learning Resources</span></a>
+    <a class="cas-brand" href="index.php"><img src="../assets/img/cas-mark.svg" alt="" width="32" height="32"> CAS <span>Learning Resources</span></a>
     <nav>
         <a href="index.php" class="<?= $active === 'home' ? 'on' : '' ?>">Home</a>
         <a href="resources.php" class="<?= $active === 'browse' ? 'on' : '' ?>">All resources</a>

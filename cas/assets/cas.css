@@ -18,6 +18,8 @@ h3 { font-size: 1.05rem; }
 
 .cas-top { background: var(--brand); color: #fff; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
 .cas-brand { color: #fff; text-decoration: none; font-weight: 700; font-size: 1.2rem; }
+.cas-brand { display: inline-flex; align-items: center; gap: 8px; }
+.cas-brand img { display: block; border-radius: 6px; }
 .cas-brand span { font-weight: 400; opacity: .85; }
 .cas-top nav { display: flex; flex-wrap: wrap; gap: 4px; }
 .cas-top nav a { color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 6px; font-size: .95rem; }
